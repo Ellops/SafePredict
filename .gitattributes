@@ -1,0 +1,3 @@
+libs/pico-ssd1306/** linguist-vendored
+libs/dht/** linguist-vendored
+*.html linguist-generated=true
